@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Guild Joining Application</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #00c6ff, #0072ff);
+            padding: 20px;
+        }
+
+        .form-box {
+            width: 100%;
+            max-width: 500px;
+            background: white;
+            padding: 30px;
+            border-radius: 18px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 7px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            font-size: 15px;
+            outline: none;
+            background: white;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            border-color: #0072ff;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 22px;
+            padding: 14px;
+            border: none;
+            border-radius: 10px;
+            background: #0072ff;
+            color: white;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #005bd1;
+        }
+
+        .note {
+            margin-top: 15px;
+            text-align: center;
+            font-size: 12px;
+            color: #777;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="form-box">
+
+    <h1>🔥 Guild Joining Application</h1>
+
+    <p class="subtitle">
+        Fill in your details to apply for our Free Fire Guild.
+    </p>
+
+    <form
+        action="https://formsubmit.co/mrindiaaniket9@gmail.com"
+        method="POST"
+    >
+
+        <!-- Email subject -->
+        <input
+            type="hidden"
+            name="_subject"
+            value="🔥 New Free Fire Guild Application"
+        >
+
+        <!-- Email template -->
+        <input
+            type="hidden"
+            name="_template"
+            value="table"
+        >
+
+        <!-- Player Name -->
+        <label for="player_name">🎮 Player Name</label>
+
+        <input
+            type="text"
+            id="player_name"
+            name="Player Name"
+            placeholder="Enter your Free Fire name"
+            required
+        >
+
+        <!-- Free Fire UID -->
+        <label for="uid">🆔 Free Fire UID</label>
+
+        <input
+            type="text"
+            id="uid"
+            name="Free Fire UID"
+            placeholder="Enter your FF UID"
+            inputmode="numeric"
+            required
+        >
+
+        <!-- Email -->
+        <label for="email">📧 Email</label>
+
+        <input
+            type="email"
+            id="email"
+            name="Email"
+            placeholder="example@gmail.com"
+            required
+        >
+
+        <!-- Instagram -->
+        <label for="instagram">📸 Instagram ID</label>
+
+        <input
+            type="text"
+            id="instagram"
+            name="Instagram ID"
+            placeholder="@yourusername"
+        >
+
+        <!-- City -->
+        <label for="city">🏙️ City / Area</label>
+
+        <input
+            type="text"
+            id="city"
+            name="City / Area"
+            placeholder="Enter your city or area"
+            required
+        >
+
+        <!-- Age -->
+        <label for="age">🎂 Age</label>
+
+        <input
+            type="number"
+            id="age"
+            name="Age"
+            placeholder="Enter your age"
+            min="13"
+            max="100"
+            required
+        >
+
+        <!-- Rank -->
+        <label for="rank">🏆 Current Rank</label>
+
+        <select
+            id="rank"
+            name="Current Rank"
+            required
+        >
+            <option value="">-- Select Rank --</option>
+            <option>Bronze</option>
+            <option>Silver</option>
+            <option>Gold</option>
+            <option>Platinum</option>
+            <option>Diamond</option>
+            <option>Heroic</option>
+            <option>Master</option>
+            <option>Grandmaster</option>
+        </select>
+
+        <!-- Reason -->
+        <label for="reason">💬 Why do you want to join?</label>
+
+        <textarea
+            id="reason"
+            name="Joining Reason"
+            placeholder="Tell us why you want to join our guild..."
+            required
+        ></textarea>
+
+        <!-- Submit -->
+        <button type="submit">
+            🚀 Submit Application
+        </button>
+
+    </form>
+
+    <p class="note">
+        Thanks for applying! ❤️ We will review your application.
+    </p>
+
+</div>
+
+</body>
+</html>
